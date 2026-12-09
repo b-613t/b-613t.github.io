@@ -80,7 +80,7 @@ In principle, our trivial praises toward the infinite Being have absolutely no m
 
 Lastly, there is something you must absolutely be careful about. You must never confuse Lord Yaho, who created us, with Lord Yahweh, the Creator of Christianity. And you must not disparage or be hostile to those who believe in Jesus just because He is different from our great Lord Pahan.
 
-Yaho is an exclamation uttered when something fun happens, and Pahan (破閑) means doing something to eliminate boredom and idleness.
+​In Korean, Yaho is an exclamation shouted when something fun happens (much like "Yahoo!" in English), and Pahan (파한, 破閑) is a Sino-Korean term that literally means 'breaking idleness'—in other words, simply killing time.
 
 I pray that the Lord will find His joy not in the hardships and sufferings of the saints, but in their rewards and happiness.
 
